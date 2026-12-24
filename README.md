@@ -14,7 +14,7 @@ I am a **Business Analytics student** and NCAA Division II student-athlete at Fe
 
 ### 📚 Relevant Coursework
 
-* **Analytics & Visualization:** Database Management Systems, Intro to Big Data & Data Mining, Python I, Data Structures & Algorithms, Business Analytics, Marketing Research, Statistics I & II
+* **Analytics & Visualization:** Database Management Systems, Intro to Big Data & Data Mining, Python I, Data Structures & Algorithms, Artificial Intelligence, Business Analytics, Marketing Research, Statistics I & II
 * **Business & Strategy:** Corporate Finance, Project & Program Management, Production & Operations Management, Leadership & Strategy, Business Policy
 
 ---
